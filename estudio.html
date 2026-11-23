@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Duraznito · Estudio</title>
+  <link rel="stylesheet" href="assets/base.css">
+  <style>
+    body { background: var(--blanco); color: var(--tinta); }
+    .est { padding-block: 48px 96px; }
+    .est h1, .est h2 { font-family: var(--f-marca); font-weight: 400; text-transform: lowercase; line-height: 1; }
+    .est h1 { font-size: clamp(2.6rem, 6vw, 4.4rem); }
+    .est h2 { font-size: clamp(2rem, 4vw, 3rem); margin-top: 72px; }
+    .est .punto-final { color: var(--vino); }
+    .est p.baja { color: var(--grafito); max-width: 62ch; margin-top: 12px; font-size: 15px; line-height: 1.55; }
+    .variantes-logo { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-top: 28px; }
+    .vl { border-radius: 10px; aspect-ratio: 1; display: grid; place-items: center; }
+    .vl img { width: 62%; }
+    figure { margin: 0; } figcaption { margin-top: 10px; font-size: 14px; font-weight: 500; } figcaption span { display: block; font-weight: 400; color: var(--grafito); font-size: 13px; }
+    .lockups { display: grid; gap: 16px; margin-top: 28px; }
+    .lockup { display: flex; align-items: center; gap: 18px; padding: 28px 32px; border-radius: 10px; background: var(--nacar); }
+    .lockup img.d { height: 64px; } .lockup img.w { height: 44px; }
+    .lockup--vino { background: var(--vino); } .lockup--vino img.w { filter: invert(1) brightness(1.2); }
+    .chicos { display: flex; flex-wrap: wrap; align-items: end; gap: 24px; margin-top: 28px; }
+    .chico { display: grid; justify-items: center; gap: 8px; font-size: 12px; color: var(--grafito); }
+    .tab { display: flex; align-items: center; gap: 8px; padding: 8px 14px 8px 10px; border-radius: 10px 10px 0 0; background: #e9e6e3; font-size: 13px; color: var(--tinta); }
+    .tab img { width: 16px; height: 16px; }
+    .modelos { display: grid; grid-template-columns: minmax(0, 360px) minmax(0, 1fr); gap: 32px; margin-top: 28px; align-items: start; }
+    .modelos img { width: 100%; border-radius: 10px; }
+    .modelos ol { margin: 12px 0 0 18px; font-size: 15px; line-height: 1.55; } .modelos li { margin-top: 8px; }
+    .elenco { display: grid; gap: 28px; margin-top: 28px; } .elenco img { width: 100%; border-radius: 10px; display: block; }
+    .vias { margin: 12px 0 0 18px; font-size: 15px; line-height: 1.55; max-width: 72ch; } .vias li { margin-top: 8px; }
+    .aviso { margin-top: 16px; padding: 14px 16px; border-radius: 10px; background: #f6eef0; color: var(--vino); font-size: 14px; }
+    @media (max-width: 759px) { .modelos { grid-template-columns: 1fr; } .lockup { padding: 20px; } .lockup img.d { height: 48px; } .lockup img.w { height: 32px; } }
+  </style>
+</head>
+<body>
+  <main class="est page-width">
+    <p class="seccion-cabeza__que">Estudio · 5-nov · para que Max elija</p>
+    <h1>logo y modelos<span class="punto-final">.</span></h1>
+    <p class="baja">Dos pruebas antes de tocar la tienda: el logo nuevo (tu durazno de referencia, con color) y las modelos de la marca.</p>
+
+    <h2>el durazno<span class="punto-final">.</span></h2>
+    <p class="baja">Elegido (5-nov): tu referencia tal cual, vectorizada desde tu misma imagen, en línea vino y en nácar sobre vino. Ya está en la tienda: encabezado, pie y favicon.</p>
+    <div class="variantes-logo">
+      <figure><div class="vl" style="background:#fff;box-shadow:inset 0 0 0 1px #eee"><img src="assets/desvelo-estudio-referencia-durazno.png?v=1795441518" alt="" style="width:92%"></div><figcaption>Tu referencia<span>La original, en negro.</span></figcaption></figure>
+      <figure><div class="vl" style="background:var(--nacar)"><img src="assets/desvelo-durazno-a-trazo-vino.svg?v=1795441518" alt="" style="width:74%"></div><figcaption>1 · Línea vino<span>Tu A: sobre claro.</span></figcaption></figure>
+      <figure><div class="vl" style="background:var(--vino)"><img src="assets/desvelo-durazno-d-nacar-sobre-vino.svg?v=1795441518" alt="" style="width:74%"></div><figcaption>2 · Nácar sobre vino<span>Tu D: perfil de Instagram, tarjeta del paquete.</span></figcaption></figure>
+    </div>
+
+    <h2>con la palabra<span class="punto-final">.</span></h2>
+    <div class="lockups">
+      <div class="lockup"><img class="d" src="assets/desvelo-durazno-a-justo.svg?v=1795441518" alt=""><img class="w" src="assets/desvelo-wordmark.svg?v=1795441518" alt="desvelo"></div>
+      <div class="lockup lockup--vino"><img class="d" src="assets/desvelo-durazno-d-justo.svg?v=1795441518" alt=""><img class="w" src="assets/desvelo-wordmark.svg?v=1795441518" alt="desvelo"></div>
+    </div>
+
+    <h2>en chico<span class="punto-final">.</span></h2>
+    <div class="chicos">
+      <div class="chico"><div class="tab"><img src="assets/desvelo-durazno-favicon.svg?v=1795441518" alt="">Duraznito · Lencería</div>pestaña</div>
+      <div class="chico"><img src="assets/desvelo-durazno-favicon.svg?v=1795441518" alt="" style="width:64px">avatar 64 px</div>
+      <div class="chico"><img src="assets/desvelo-durazno-favicon.svg?v=1795441518" alt="" style="width:32px">32 px</div>
+      
+    </div>
+
+    <h2>el elenco<span class="punto-final">.</span></h2>
+    <p class="baja">El elenco elegido (5-nov): las cuatro modelos de Duraznito, inventadas por IA: no son personas reales. Cada hoja tiene las tres vistas que fijan su cara y su cuerpo (de pie, sentada en el cubo blanco y primer plano), y se adjunta en todas las fotos que vengan para que siempre sean las mismas. Van con ropa básica ajustada porque son de referencia: la lencería va en el paso siguiente.</p>
+    <div class="elenco">
+      <figure><img src="assets/desvelo-estudio-modelo-valentina.jpg?v=1795441518" alt="Hoja de referencia de Valentina" loading="lazy"><figcaption>Valentina · Morenita latina<span>27 años, piel morena, pelo castaño largo con ondas.</span></figcaption></figure>
+      <figure><img src="assets/desvelo-estudio-modelo-luna.jpg?v=1795441518" alt="Hoja de referencia de Luna" loading="lazy"><figcaption>Luna · Gótica e-girl<span>24 años, piel muy clara, pelo negro con chasquilla, delineado, septum y tatuajes finos.</span></figcaption></figure>
+      <figure><img src="assets/desvelo-estudio-modelo-antonia.jpg?v=1795441518" alt="Hoja de referencia de Antonia" loading="lazy"><figcaption>Antonia · Rubia cuica<span>30 años, rubia miel, perlas, look «de plata vieja» de Santiago oriente.</span></figcaption></figure>
+      <figure><img src="assets/desvelo-estudio-modelo-isidora.jpg?v=1795441518" alt="Hoja de referencia de Isidora" loading="lazy"><figcaption>Isidora · Colorina con pecas (mi propuesta)<span>28 años, pecas, melena corta cobriza y ojos verdes.</span></figcaption></figure>
+    </div>
+
+    <h2>el paso siguiente<span class="punto-final">.</span></h2>
+    <p class="baja">Con el elenco listo, falta ponerles la lencería real. El generador de OpenAI (el de Codex) acepta a las modelos con esta ropa, pero <b>bloquea la lencería puesta en una persona</b>: ya rechazó el corsé, el body y el conjunto rojo.</p>
+    <p class="aviso">Para las fotos con lencería hay que elegir una vía:</p>
+    <ol class="vias">
+      <li><b>Flux por API</b> (Replicate o fal.ai): suele permitir lencería de catálogo y acepta la hoja de la modelo + la foto de la prenda real. Se paga por imagen (centavos de dólar) y necesita una cuenta con clave. Primero una prueba de 4 fotos.</li>
+      <li><b>Sesión de fotos real</b> con modelos de verdad, en este mismo estudio blanco con un cubo. Es lo que mejor cumple «igual que en la foto».</li>
+      <li><b>Mientras tanto</b>, seguimos con la prenda sola (maniquí invisible y tendida en la cama).</li>
+    </ol>
+  </main>
+</body>
+</html>
